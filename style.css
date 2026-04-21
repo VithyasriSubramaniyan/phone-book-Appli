@@ -1,0 +1,108 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+
+}
+body{
+    background: linear-gradient(to right, #e94792, #8f3461);
+}
+.container{
+    align-items: center;
+    width: 400px;
+    background: white;
+    margin-top: 10%;
+    margin-left: 35%;
+    border-radius: 10px;
+    box-shadow: box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.46);
+-webkit-box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.46);
+-moz-box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.46);
+
+}
+
+.bt{
+    background-color: #e94747;
+     padding: 10px;
+    color: white;
+    border: none;
+    border-radius: 5px;
+
+    
+}
+.bt:hover{
+    background-color: #bd7070;
+
+}
+
+.bt1{
+    background-color: #8f3461;
+    padding: 10px;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    font-size: 15px;
+}
+.bt1:hover{
+ background-color: #d07ca6;
+}
+#phone{
+    margin-left: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    gap:10px;
+    font-size: 15px;
+   
+}
+#search {
+
+    border-radius: 10px;
+    background-color: aliceblue;
+    margin-left: 20px;
+   
+
+}
+
+
+
+.contact{
+    gap:10px;
+    color: rgb(134, 23, 42);
+    padding: 7px;
+    display: flex;
+    justify-content: space-between;
+    margin: 3px;
+}
+
+.contact button{
+    margin-right: 0px;
+}
+
+h1{
+    text-align: center;
+    margin:7px;
+    color: goldenrod ;
+
+}
+input {
+   padding: 10px;
+    border:2px solid  #8f3461;
+    border-radius: 10px;
+}
+ #add-btn {
+    background-color:rgb(43, 226, 98);
+    padding: 10px;
+    border-radius: 5px;
+    color: white;
+    font-size: 15px;
+    
+    
+
+}
+ #add-btn:hover{
+    background-color: rgb(11, 99, 11);
+ }
+#search{
+    width: 70%;
+    margin: 10px;
+}

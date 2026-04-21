@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>phonebook📞</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+    <h1>My phone book📞</h1>
+    <div id="phone">
+    <input type="text"  id ="name" placeholder="Enter Name">
+    <input type="text"  id="number" placeholder="Enter Phone" pattern="\d{10}">
+   
+    <input type="text" id="search" placeholder="🔍|" onkeyup="searchContact()">
+     <button id="add-btn" onclick=" Addcontact()">+Add</button>
+    </div>
+      <h1>Contact List📃</h1>
+     <div id="clist">
+      
+
+     </div>
+
+
+    </div>
+  <script src="script.js"></script>  
+</body>
+</html>
